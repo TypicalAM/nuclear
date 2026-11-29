@@ -47,6 +47,7 @@ RUN --mount=type=bind,from=ctx,source=/,target=/ctx \
     --mount=type=tmpfs,dst=/tmp \
     --mount=type=secret,id=sb-key,target=/run/secrets/nuclear.key \
     /ctx/install-rpm-packages-nvidia && \
+    /ctx/install-guesthouse && \
     /ctx/build-kmod && \
     /ctx/build-gpu-unlock && \
     /ctx/build-initramfs && \

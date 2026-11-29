@@ -14,3 +14,6 @@ dnf -y copr enable eyecantcu/supergfxctl
 dnf -y copr enable pgaskin/looking-glass-client
 
 grep -vE '^#' /usr/share/nuclear/packages-added-nvidia | xargs dnf -y install --best --allowerasing
+
+# The install above can pull a newer libzstd from updates; the zstd binary refuses a mismatched lib and breaks dracut.
+dnf -y upgrade zstd

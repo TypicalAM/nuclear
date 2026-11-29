@@ -23,3 +23,4 @@ sudo just run-vm-qcow2
 - [x] Enable na supergfxctl
 - [x] Refind update
 - [x] Nvidia specialization image with VFIO configs ready
+- [x] Guesthouse (GPU-PV for KVM) in the nvidia image
