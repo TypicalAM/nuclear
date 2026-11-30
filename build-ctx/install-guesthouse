@@ -29,7 +29,7 @@ repo_gpgcheck=1
 gpgkey=file://$KEY_PATH
 REPO
 
-dnf -y install --enablerepo='guesthouse' guesthouse
+dnf -y install --enablerepo='guesthouse' guesthouse pipewire-utils
 
 # The app only looks for the clock helper here, where install.sh puts it setuid; the rpm ships it without the bit.
 install -D -m 4755 "$PROGRAM/guesthouse-clock-helper" /usr/local/libexec/guesthouse/guesthouse-clock-helper
